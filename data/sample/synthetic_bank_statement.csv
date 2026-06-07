@@ -1,0 +1,385 @@
+date,description,amount
+2023-01-01,Acme Payroll Salary,145000.0
+2023-01-03,Sunrise Apartments Rent,-42000.0
+2023-01-05,Netflix Subscription,-649.0
+2023-01-08,City Power Electric Bill,-2649.78
+2023-01-10,Fiber Broadband Internet,-1199.0
+2023-01-12,BigBasket Grocery Order,-4080.5
+2023-01-16,Trader Joe Grocery Run,-3195.95
+2023-01-18,Swiggy Dinner,-1872.65
+2023-01-22,Amazon Shopping,-3209.2
+2023-01-24,Shell Fuel Station,-2597.49
+2023-02-01,Acme Payroll Salary,145000.0
+2023-02-03,Sunrise Apartments Rent,-42000.0
+2023-02-05,Netflix Subscription,-649.0
+2023-02-08,City Power Electric Bill,-2639.17
+2023-02-10,Fiber Broadband Internet,-1199.0
+2023-02-12,BigBasket Grocery Order,-3663.91
+2023-02-16,Trader Joe Grocery Run,-3272.27
+2023-02-18,Swiggy Dinner,-1805.12
+2023-02-22,Amazon Shopping,-2359.14
+2023-02-24,Shell Fuel Station,-2192.93
+2023-02-28,BookMyShow Movie Night,-1181.03
+2023-03-01,Acme Payroll Salary,145000.0
+2023-03-03,Sunrise Apartments Rent,-42000.0
+2023-03-05,Netflix Subscription,-649.0
+2023-03-08,City Power Electric Bill,-2817.48
+2023-03-10,Fiber Broadband Internet,-1199.0
+2023-03-12,BigBasket Grocery Order,-4211.7
+2023-03-16,Trader Joe Grocery Run,-2856.64
+2023-03-18,Swiggy Dinner,-1986.05
+2023-03-22,Amazon Shopping,-3211.85
+2023-03-24,Shell Fuel Station,-2870.37
+2023-03-26,MakeMyTrip Flight Booking,-17723.84
+2023-04-01,Acme Payroll Salary,145000.0
+2023-04-03,Sunrise Apartments Rent,-42000.0
+2023-04-05,Netflix Subscription,-649.0
+2023-04-08,City Power Electric Bill,-2981.51
+2023-04-10,Fiber Broadband Internet,-1199.0
+2023-04-12,BigBasket Grocery Order,-4294.04
+2023-04-16,Trader Joe Grocery Run,-3543.61
+2023-04-18,Swiggy Dinner,-1582.18
+2023-04-22,Amazon Shopping,-2658.92
+2023-04-24,Shell Fuel Station,-2356.08
+2023-05-01,Acme Payroll Salary,145000.0
+2023-05-03,Sunrise Apartments Rent,-42000.0
+2023-05-05,Netflix Subscription,-649.0
+2023-05-08,City Power Electric Bill,-3103.02
+2023-05-10,Fiber Broadband Internet,-1199.0
+2023-05-12,BigBasket Grocery Order,-4415.48
+2023-05-16,Trader Joe Grocery Run,-3116.98
+2023-05-18,Swiggy Dinner,-1621.67
+2023-05-22,Amazon Shopping,-4177.12
+2023-05-24,Shell Fuel Station,-2443.33
+2023-05-27,Health Pharmacy,-2143.56
+2023-06-01,Acme Payroll Salary,145000.0
+2023-06-03,Sunrise Apartments Rent,-42000.0
+2023-06-05,Netflix Subscription,-649.0
+2023-06-08,City Power Electric Bill,-2795.59
+2023-06-10,Fiber Broadband Internet,-1199.0
+2023-06-12,BigBasket Grocery Order,-3775.64
+2023-06-16,Trader Joe Grocery Run,-3382.64
+2023-06-18,Swiggy Dinner,-1658.13
+2023-06-22,Amazon Shopping,-2004.05
+2023-06-24,Shell Fuel Station,-2475.08
+2023-06-26,MakeMyTrip Flight Booking,-14779.25
+2023-07-01,Acme Payroll Salary,145000.0
+2023-07-03,Sunrise Apartments Rent,-42000.0
+2023-07-05,Netflix Subscription,-649.0
+2023-07-08,City Power Electric Bill,-2630.12
+2023-07-10,Fiber Broadband Internet,-1199.0
+2023-07-12,BigBasket Grocery Order,-4174.49
+2023-07-16,Trader Joe Grocery Run,-3528.77
+2023-07-18,Swiggy Dinner,-1630.96
+2023-07-22,Amazon Shopping,-1577.06
+2023-07-24,Shell Fuel Station,-2764.14
+2023-08-01,Acme Payroll Salary,145000.0
+2023-08-03,Sunrise Apartments Rent,-42000.0
+2023-08-05,Netflix Subscription,-649.0
+2023-08-08,City Power Electric Bill,-2495.31
+2023-08-10,Fiber Broadband Internet,-1199.0
+2023-08-12,BigBasket Grocery Order,-4152.26
+2023-08-16,Trader Joe Grocery Run,-3324.51
+2023-08-18,Swiggy Dinner,-1149.9
+2023-08-22,Amazon Shopping,-2113.97
+2023-08-24,Shell Fuel Station,-2659.79
+2023-08-28,BookMyShow Movie Night,-1186.59
+2023-09-01,Acme Payroll Salary,145000.0
+2023-09-03,Sunrise Apartments Rent,-42000.0
+2023-09-05,Netflix Subscription,-649.0
+2023-09-08,City Power Electric Bill,-2546.2
+2023-09-10,Fiber Broadband Internet,-1199.0
+2023-09-12,BigBasket Grocery Order,-4275.51
+2023-09-16,Trader Joe Grocery Run,-2860.98
+2023-09-18,Swiggy Dinner,-1666.63
+2023-09-22,Amazon Shopping,-2199.48
+2023-09-24,Shell Fuel Station,-1868.44
+2023-09-26,MakeMyTrip Flight Booking,-16189.16
+2023-10-01,Acme Payroll Salary,145000.0
+2023-10-03,Sunrise Apartments Rent,-42000.0
+2023-10-05,Netflix Subscription,-649.0
+2023-10-08,City Power Electric Bill,-2613.44
+2023-10-10,Fiber Broadband Internet,-1199.0
+2023-10-12,BigBasket Grocery Order,-4385.32
+2023-10-16,Trader Joe Grocery Run,-3055.46
+2023-10-18,Swiggy Dinner,-1946.8
+2023-10-22,Amazon Shopping,-3321.37
+2023-10-24,Shell Fuel Station,-2358.86
+2023-11-01,Acme Payroll Salary,145000.0
+2023-11-03,Sunrise Apartments Rent,-42000.0
+2023-11-05,Netflix Subscription,-649.0
+2023-11-08,City Power Electric Bill,-2488.22
+2023-11-10,Fiber Broadband Internet,-1199.0
+2023-11-12,BigBasket Grocery Order,-3741.91
+2023-11-16,Trader Joe Grocery Run,-3563.23
+2023-11-18,Swiggy Dinner,-1848.66
+2023-11-22,Amazon Shopping,-2217.79
+2023-11-24,Shell Fuel Station,-2897.73
+2023-11-27,Health Pharmacy,-1988.95
+2023-12-01,Acme Payroll Salary,145000.0
+2023-12-03,Sunrise Apartments Rent,-42000.0
+2023-12-05,Netflix Subscription,-649.0
+2023-12-08,City Power Electric Bill,-2667.51
+2023-12-10,Fiber Broadband Internet,-1199.0
+2023-12-12,BigBasket Grocery Order,-3697.19
+2023-12-16,Trader Joe Grocery Run,-2858.71
+2023-12-18,Swiggy Dinner,-1731.8
+2023-12-22,Amazon Shopping,-3131.72
+2023-12-24,Shell Fuel Station,-2375.06
+2023-12-26,MakeMyTrip Flight Booking,-10691.18
+2024-01-01,Acme Payroll Salary,145000.0
+2024-01-03,Sunrise Apartments Rent,-42000.0
+2024-01-05,Netflix Subscription,-649.0
+2024-01-08,City Power Electric Bill,-2727.04
+2024-01-10,Fiber Broadband Internet,-1199.0
+2024-01-12,BigBasket Grocery Order,-4321.47
+2024-01-16,Trader Joe Grocery Run,-2976.59
+2024-01-18,Swiggy Dinner,-1680.19
+2024-01-22,Amazon Shopping,-2977.56
+2024-01-24,Shell Fuel Station,-2634.22
+2024-02-01,Acme Payroll Salary,145000.0
+2024-02-03,Sunrise Apartments Rent,-42000.0
+2024-02-05,Netflix Subscription,-649.0
+2024-02-08,City Power Electric Bill,-2652.07
+2024-02-10,Fiber Broadband Internet,-1199.0
+2024-02-12,BigBasket Grocery Order,-4377.43
+2024-02-16,Trader Joe Grocery Run,-2691.86
+2024-02-18,Swiggy Dinner,-1486.73
+2024-02-22,Amazon Shopping,-2821.73
+2024-02-24,Shell Fuel Station,-2099.49
+2024-02-28,BookMyShow Movie Night,-1261.18
+2024-03-01,Acme Payroll Salary,145000.0
+2024-03-03,Sunrise Apartments Rent,-42000.0
+2024-03-05,Netflix Subscription,-649.0
+2024-03-08,City Power Electric Bill,-2460.62
+2024-03-10,Fiber Broadband Internet,-1199.0
+2024-03-12,BigBasket Grocery Order,-4202.16
+2024-03-16,Trader Joe Grocery Run,-2895.82
+2024-03-18,Swiggy Dinner,-1972.72
+2024-03-22,Amazon Shopping,-2487.99
+2024-03-24,Shell Fuel Station,-2806.46
+2024-03-26,MakeMyTrip Flight Booking,-19588.32
+2024-04-01,Acme Payroll Salary,145000.0
+2024-04-03,Sunrise Apartments Rent,-42000.0
+2024-04-05,Netflix Subscription,-649.0
+2024-04-08,City Power Electric Bill,-2704.81
+2024-04-10,Fiber Broadband Internet,-1199.0
+2024-04-12,BigBasket Grocery Order,-4559.97
+2024-04-16,Trader Joe Grocery Run,-3042.58
+2024-04-18,Swiggy Dinner,-1088.81
+2024-04-22,Amazon Shopping,-3548.55
+2024-04-24,Shell Fuel Station,-2487.18
+2024-05-01,Acme Payroll Salary,145000.0
+2024-05-03,Sunrise Apartments Rent,-42000.0
+2024-05-05,Netflix Subscription,-649.0
+2024-05-08,City Power Electric Bill,-2613.03
+2024-05-10,Fiber Broadband Internet,-1199.0
+2024-05-12,BigBasket Grocery Order,-4002.79
+2024-05-16,Trader Joe Grocery Run,-3161.74
+2024-05-18,Swiggy Dinner,-1701.48
+2024-05-22,Amazon Shopping,-2167.78
+2024-05-24,Shell Fuel Station,-2144.03
+2024-05-27,Health Pharmacy,-2160.1
+2024-06-01,Acme Payroll Salary,145000.0
+2024-06-03,Sunrise Apartments Rent,-42000.0
+2024-06-05,Netflix Subscription,-649.0
+2024-06-08,City Power Electric Bill,-2664.25
+2024-06-10,Fiber Broadband Internet,-1199.0
+2024-06-12,BigBasket Grocery Order,-4185.89
+2024-06-16,Trader Joe Grocery Run,-3469.07
+2024-06-18,Swiggy Dinner,-1585.04
+2024-06-22,Amazon Shopping,-3572.16
+2024-06-24,Shell Fuel Station,-2008.38
+2024-06-26,MakeMyTrip Flight Booking,-14018.14
+2024-07-01,Acme Payroll Salary,145000.0
+2024-07-03,Sunrise Apartments Rent,-42000.0
+2024-07-05,Netflix Subscription,-649.0
+2024-07-08,City Power Electric Bill,-2633.92
+2024-07-10,Fiber Broadband Internet,-1199.0
+2024-07-12,BigBasket Grocery Order,-4436.41
+2024-07-16,Trader Joe Grocery Run,-3141.51
+2024-07-18,Swiggy Dinner,-2149.44
+2024-07-22,Amazon Shopping,-3818.27
+2024-07-24,Shell Fuel Station,-2191.15
+2024-08-01,Acme Payroll Salary,145000.0
+2024-08-03,Sunrise Apartments Rent,-42000.0
+2024-08-05,Netflix Subscription,-649.0
+2024-08-08,City Power Electric Bill,-3033.14
+2024-08-10,Fiber Broadband Internet,-1199.0
+2024-08-12,BigBasket Grocery Order,-3861.36
+2024-08-16,Trader Joe Grocery Run,-3711.13
+2024-08-18,Swiggy Dinner,-1460.82
+2024-08-22,Amazon Shopping,-3560.95
+2024-08-24,Shell Fuel Station,-2066.3
+2024-08-28,BookMyShow Movie Night,-1176.43
+2024-09-01,Acme Payroll Salary,145000.0
+2024-09-03,Sunrise Apartments Rent,-42000.0
+2024-09-05,Netflix Subscription,-649.0
+2024-09-08,City Power Electric Bill,-2926.63
+2024-09-10,Fiber Broadband Internet,-1199.0
+2024-09-12,BigBasket Grocery Order,-3700.34
+2024-09-16,Trader Joe Grocery Run,-2595.4
+2024-09-18,Swiggy Dinner,-1666.45
+2024-09-22,Amazon Shopping,-3046.52
+2024-09-24,Shell Fuel Station,-2347.96
+2024-09-26,MakeMyTrip Flight Booking,-16937.88
+2024-10-01,Acme Payroll Salary,145000.0
+2024-10-03,Sunrise Apartments Rent,-42000.0
+2024-10-05,Netflix Subscription,-649.0
+2024-10-08,City Power Electric Bill,-2452.25
+2024-10-10,Fiber Broadband Internet,-1199.0
+2024-10-12,BigBasket Grocery Order,-4417.16
+2024-10-16,Trader Joe Grocery Run,-3117.92
+2024-10-18,Swiggy Dinner,-1848.32
+2024-10-22,Amazon Shopping,-3363.47
+2024-10-24,Shell Fuel Station,-2683.32
+2024-11-01,Acme Payroll Salary,145000.0
+2024-11-03,Sunrise Apartments Rent,-42000.0
+2024-11-05,Netflix Subscription,-649.0
+2024-11-08,City Power Electric Bill,-2423.73
+2024-11-10,Fiber Broadband Internet,-1199.0
+2024-11-12,BigBasket Grocery Order,-4261.64
+2024-11-16,Trader Joe Grocery Run,-2761.93
+2024-11-18,Swiggy Dinner,-1646.67
+2024-11-22,Amazon Shopping,-3424.96
+2024-11-24,Shell Fuel Station,-2398.01
+2024-11-27,Health Pharmacy,-2018.07
+2024-12-01,Acme Payroll Salary,145000.0
+2024-12-03,Sunrise Apartments Rent,-42000.0
+2024-12-05,Netflix Subscription,-649.0
+2024-12-08,City Power Electric Bill,-2648.57
+2024-12-10,Fiber Broadband Internet,-1199.0
+2024-12-12,BigBasket Grocery Order,-4350.11
+2024-12-16,Trader Joe Grocery Run,-3204.97
+2024-12-18,Swiggy Dinner,-1994.64
+2024-12-22,Amazon Shopping,-3526.16
+2024-12-24,Shell Fuel Station,-1803.78
+2024-12-26,MakeMyTrip Flight Booking,-16178.08
+2025-01-01,Acme Payroll Salary,145000.0
+2025-01-03,Sunrise Apartments Rent,-42000.0
+2025-01-05,Netflix Subscription,-649.0
+2025-01-08,City Power Electric Bill,-2839.74
+2025-01-10,Fiber Broadband Internet,-1199.0
+2025-01-12,BigBasket Grocery Order,-4065.07
+2025-01-16,Trader Joe Grocery Run,-2607.45
+2025-01-18,Swiggy Dinner,-2013.51
+2025-01-22,Amazon Shopping,-2987.67
+2025-01-24,Shell Fuel Station,-2489.62
+2025-02-01,Acme Payroll Salary,145000.0
+2025-02-03,Sunrise Apartments Rent,-42000.0
+2025-02-05,Netflix Subscription,-649.0
+2025-02-08,City Power Electric Bill,-2966.98
+2025-02-10,Fiber Broadband Internet,-1199.0
+2025-02-12,BigBasket Grocery Order,-3906.03
+2025-02-16,Trader Joe Grocery Run,-3108.21
+2025-02-18,Swiggy Dinner,-1632.14
+2025-02-22,Amazon Shopping,-3477.08
+2025-02-24,Shell Fuel Station,-2163.56
+2025-02-28,BookMyShow Movie Night,-1297.07
+2025-03-01,Acme Payroll Salary,145000.0
+2025-03-03,Sunrise Apartments Rent,-42000.0
+2025-03-05,Netflix Subscription,-649.0
+2025-03-08,City Power Electric Bill,-2675.72
+2025-03-10,Fiber Broadband Internet,-1199.0
+2025-03-12,BigBasket Grocery Order,-4643.3
+2025-03-16,Trader Joe Grocery Run,-3525.64
+2025-03-18,Swiggy Dinner,-1316.12
+2025-03-22,Amazon Shopping,-3256.39
+2025-03-24,Shell Fuel Station,-2212.5
+2025-03-26,MakeMyTrip Flight Booking,-14584.48
+2025-04-01,Acme Payroll Salary,145000.0
+2025-04-03,Sunrise Apartments Rent,-42000.0
+2025-04-05,Netflix Subscription,-649.0
+2025-04-08,City Power Electric Bill,-2729.41
+2025-04-10,Fiber Broadband Internet,-1199.0
+2025-04-12,BigBasket Grocery Order,-4403.18
+2025-04-16,Trader Joe Grocery Run,-2879.47
+2025-04-18,Swiggy Dinner,-1725.47
+2025-04-22,Amazon Shopping,-2936.3
+2025-04-24,Shell Fuel Station,-2293.33
+2025-05-01,Acme Payroll Salary,145000.0
+2025-05-03,Sunrise Apartments Rent,-42000.0
+2025-05-05,Netflix Subscription,-649.0
+2025-05-08,City Power Electric Bill,-2438.23
+2025-05-10,Fiber Broadband Internet,-1199.0
+2025-05-12,BigBasket Grocery Order,-3927.8
+2025-05-16,Trader Joe Grocery Run,-2966.09
+2025-05-18,Swiggy Dinner,-1790.89
+2025-05-22,Amazon Shopping,-4043.77
+2025-05-24,Shell Fuel Station,-2015.14
+2025-05-27,Health Pharmacy,-1560.07
+2025-06-01,Acme Payroll Salary,145000.0
+2025-06-03,Sunrise Apartments Rent,-42000.0
+2025-06-05,Netflix Subscription,-649.0
+2025-06-08,City Power Electric Bill,-2675.33
+2025-06-10,Fiber Broadband Internet,-1199.0
+2025-06-12,BigBasket Grocery Order,-3983.25
+2025-06-16,Trader Joe Grocery Run,-2826.49
+2025-06-18,Swiggy Dinner,-1442.2
+2025-06-22,Amazon Shopping,-1970.75
+2025-06-24,Shell Fuel Station,-2436.69
+2025-06-26,MakeMyTrip Flight Booking,-10712.57
+2025-07-01,Acme Payroll Salary,145000.0
+2025-07-03,Sunrise Apartments Rent,-42000.0
+2025-07-05,Netflix Subscription,-649.0
+2025-07-08,City Power Electric Bill,-2874.39
+2025-07-10,Fiber Broadband Internet,-1199.0
+2025-07-12,BigBasket Grocery Order,-3855.31
+2025-07-16,Trader Joe Grocery Run,-2927.12
+2025-07-18,Swiggy Dinner,-1431.6
+2025-07-22,Amazon Shopping,-1108.89
+2025-07-24,Shell Fuel Station,-1854.67
+2025-08-01,Acme Payroll Salary,145000.0
+2025-08-03,Sunrise Apartments Rent,-42000.0
+2025-08-05,Netflix Subscription,-649.0
+2025-08-08,City Power Electric Bill,-2856.13
+2025-08-10,Fiber Broadband Internet,-1199.0
+2025-08-12,BigBasket Grocery Order,-4875.47
+2025-08-16,Trader Joe Grocery Run,-2814.09
+2025-08-18,Swiggy Dinner,-1903.75
+2025-08-22,Amazon Shopping,-2811.16
+2025-08-24,Shell Fuel Station,-2048.08
+2025-08-28,BookMyShow Movie Night,-1495.88
+2025-09-01,Acme Payroll Salary,145000.0
+2025-09-03,Sunrise Apartments Rent,-42000.0
+2025-09-05,Netflix Subscription,-649.0
+2025-09-08,City Power Electric Bill,-3029.8
+2025-09-10,Fiber Broadband Internet,-1199.0
+2025-09-12,BigBasket Grocery Order,-4096.28
+2025-09-16,Trader Joe Grocery Run,-3084.46
+2025-09-18,Swiggy Dinner,-1711.45
+2025-09-22,Amazon Shopping,-2765.32
+2025-09-24,Shell Fuel Station,-2558.15
+2025-09-26,MakeMyTrip Flight Booking,-18283.74
+2025-10-01,Acme Payroll Salary,145000.0
+2025-10-03,Sunrise Apartments Rent,-42000.0
+2025-10-05,Netflix Subscription,-649.0
+2025-10-08,City Power Electric Bill,-2680.0
+2025-10-10,Fiber Broadband Internet,-1199.0
+2025-10-12,BigBasket Grocery Order,-4588.68
+2025-10-16,Trader Joe Grocery Run,-3675.22
+2025-10-18,Swiggy Dinner,-1523.58
+2025-10-22,Amazon Shopping,-2855.26
+2025-10-24,Shell Fuel Station,-2178.04
+2025-11-01,Acme Payroll Salary,145000.0
+2025-11-03,Sunrise Apartments Rent,-42000.0
+2025-11-05,Netflix Subscription,-649.0
+2025-11-08,City Power Electric Bill,-2828.07
+2025-11-10,Fiber Broadband Internet,-1199.0
+2025-11-12,BigBasket Grocery Order,-4463.22
+2025-11-16,Trader Joe Grocery Run,-3449.67
+2025-11-18,Swiggy Dinner,-1871.66
+2025-11-22,Amazon Shopping,-2624.13
+2025-11-24,Shell Fuel Station,-2534.89
+2025-11-27,Health Pharmacy,-1743.18
+2025-12-01,Acme Payroll Salary,145000.0
+2025-12-03,Sunrise Apartments Rent,-42000.0
+2025-12-05,Netflix Subscription,-649.0
+2025-12-08,City Power Electric Bill,-2588.84
+2025-12-10,Fiber Broadband Internet,-1199.0
+2025-12-12,BigBasket Grocery Order,-3389.94
+2025-12-16,Trader Joe Grocery Run,-3587.48
+2025-12-18,Swiggy Dinner,-1428.02
+2025-12-22,Amazon Shopping,-2880.54
+2025-12-24,Shell Fuel Station,-2304.21
+2025-12-26,MakeMyTrip Flight Booking,-18124.66
