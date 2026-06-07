@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Local runtime data
+data/*.sqlite
+data/*.sqlite3
+data/*.db
+data/plaid_sync.json
+
+# Generated reports and exports
+reports/*.csv
+reports/*.html
+reports/*.pdf
+
+# Model and cache artifacts
+model_artifacts/
+checkpoints/
+lightning_logs/
+mlruns/
+.streamlit/secrets.toml

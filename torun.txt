@@ -1,0 +1,62 @@
+Personal Finance Forecaster - How to Run
+=======================================
+
+1. Open a terminal in this project folder.
+
+2. Create a virtual environment:
+
+   python3 -m venv .venv
+
+3. Activate the virtual environment:
+
+   source .venv/bin/activate
+
+4. Install the project:
+
+   pip install -e ".[app,models,sync,dev]"
+
+   If model dependencies are heavy on your machine, use this lighter install:
+
+   pip install -e ".[app,dev]"
+
+5. Import the sample data:
+
+   pff import data/sample/synthetic_bank_statement.csv
+
+6. Generate a forecast:
+
+   pff forecast
+
+7. Generate a backtest report:
+
+   pff backtest
+
+8. Start the dashboard:
+
+   streamlit run app.py
+
+9. Open the local Streamlit URL shown in the terminal.
+   It is usually:
+
+   http://localhost:8501
+
+10. Optional: export a PDF summary:
+
+   pff export --income 120000 --goal 200000
+
+11. Optional: run tests:
+
+   pytest
+
+Outputs
+-------
+
+- Forecast CSV: reports/latest_forecast.csv
+- Backtest HTML: reports/backtest.html
+- PDF report: reports/forecast_report.pdf
+- Local database: data/demo.sqlite3
+
+License
+-------
+
+This project is licensed under the MIT License. See LICENSE for details.

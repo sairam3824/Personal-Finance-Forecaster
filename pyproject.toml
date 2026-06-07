@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "personal-finance-forecaster"
+version = "0.1.0"
+description = "Privacy-first local personal finance forecasting for Apple Silicon."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Sai Rama Linga Reddy Maruri" }
+]
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "PyYAML>=6.0",
+  "python-dateutil>=2.9",
+  "typing-extensions>=4.12",
+]
+
+[project.optional-dependencies]
+app = [
+  "streamlit>=1.44",
+  "matplotlib>=3.8",
+  "reportlab>=4.2",
+]
+models = [
+  "holidays>=0.57",
+  "lightgbm>=4.5",
+  "prophet>=1.1.6",
+  "torch>=2.4",
+  "lightning>=2.4",
+  "pytorch-forecasting>=1.0",
+]
+sync = [
+  "requests>=2.32",
+]
+dev = [
+  "pytest>=8.3",
+]
+
+[project.scripts]
+pff = "pff.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
