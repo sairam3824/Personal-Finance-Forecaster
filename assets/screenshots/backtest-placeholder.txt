@@ -1,0 +1,1 @@
+Replace this file with a backtest report screenshot after generating reports/backtest.html.
