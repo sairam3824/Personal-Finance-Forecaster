@@ -1,0 +1,75 @@
+banks:
+  - name: hdfc
+    country: IN
+    currency: INR
+    dayfirst: true
+    match_headers: ["Date", "Narration", "Withdrawal Amt.", "Deposit Amt."]
+    columns:
+      date: "Date"
+      description: "Narration"
+      debit: "Withdrawal Amt."
+      credit: "Deposit Amt."
+      reference: "Chq./Ref.No."
+  - name: sbi
+    country: IN
+    currency: INR
+    dayfirst: true
+    match_headers: ["Txn Date", "Description", "Debit", "Credit"]
+    columns:
+      date: "Txn Date"
+      description: "Description"
+      debit: "Debit"
+      credit: "Credit"
+      balance: "Balance"
+  - name: icici
+    country: IN
+    currency: INR
+    dayfirst: true
+    match_headers: ["Transaction Date", "Transaction Remarks", "Withdrawal Amount (INR)", "Deposit Amount (INR)"]
+    columns:
+      date: "Transaction Date"
+      description: "Transaction Remarks"
+      debit: "Withdrawal Amount (INR)"
+      credit: "Deposit Amount (INR)"
+  - name: chase
+    country: US
+    currency: USD
+    dayfirst: false
+    match_headers: ["Transaction Date", "Description", "Amount", "Type"]
+    columns:
+      date: "Transaction Date"
+      description: "Description"
+      amount: "Amount"
+      credit_debit: "Type"
+    debit_values: ["DEBIT", "Sale"]
+    credit_values: ["CREDIT", "Payment", "Deposit"]
+  - name: bofa
+    country: US
+    currency: USD
+    dayfirst: false
+    match_headers: ["Date", "Description", "Amount"]
+    columns:
+      date: "Date"
+      description: "Description"
+      amount: "Amount"
+  - name: generic_india
+    country: IN
+    currency: INR
+    dayfirst: true
+    match_headers: ["date", "description", "debit", "credit"]
+    columns:
+      date: "date"
+      description: "description"
+      debit: "debit"
+      credit: "credit"
+      amount: "amount"
+  - name: generic_us
+    country: US
+    currency: USD
+    dayfirst: false
+    match_headers: ["date", "description", "amount"]
+    columns:
+      date: "date"
+      description: "description"
+      amount: "amount"
+

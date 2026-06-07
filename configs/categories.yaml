@@ -1,0 +1,83 @@
+categories:
+  Rent:
+    - "\\brent\\b"
+    - "\\blease\\b"
+    - "\\bproperty management\\b"
+  Groceries:
+    - "\\bbigbasket\\b"
+    - "\\binstamart\\b"
+    - "\\bzepto\\b"
+    - "\\bwhole foods\\b"
+    - "\\btrader joe\\b"
+    - "\\bgrocery\\b"
+  Dining:
+    - "\\bzomato\\b"
+    - "\\bswiggy\\b"
+    - "\\buber eats\\b"
+    - "\\bdoordash\\b"
+    - "\\brestaurant\\b"
+    - "\\bcafe\\b"
+  Utilities:
+    - "\\belectric\\b"
+    - "\\bpower\\b"
+    - "\\bwater\\b"
+    - "\\bgas bill\\b"
+    - "\\binternet\\b"
+    - "\\bbroadband\\b"
+  Travel:
+    - "\\bair\\b"
+    - "\\bflight\\b"
+    - "\\birctc\\b"
+    - "\\bhotel\\b"
+    - "\\btrip\\b"
+    - "\\bmakemytrip\\b"
+    - "\\buber\\b"
+    - "\\bola\\b"
+  Subscriptions:
+    - "\\bnetflix\\b"
+    - "\\bspotify\\b"
+    - "\\bprime video\\b"
+    - "\\bapple.com/bill\\b"
+    - "\\bsubscription\\b"
+  Shopping:
+    - "\\bamazon\\b"
+    - "\\bflipkart\\b"
+    - "\\bmyntra\\b"
+    - "\\btarget\\b"
+    - "\\bwalmart\\b"
+  Health:
+    - "\\bpharmacy\\b"
+    - "\\bhospital\\b"
+    - "\\bclinic\\b"
+    - "\\bmed\\b"
+  Salary:
+    - "\\bsalary\\b"
+    - "\\bpayroll\\b"
+    - "\\bpaycheck\\b"
+  Entertainment:
+    - "\\bmovie\\b"
+    - "\\bcinema\\b"
+    - "\\bconcert\\b"
+    - "\\bbookmyshow\\b"
+  Fuel:
+    - "\\bpetrol\\b"
+    - "\\bfuel\\b"
+    - "\\bshell\\b"
+    - "\\bchevron\\b"
+  Insurance:
+    - "\\binsurance\\b"
+    - "\\bpolicy\\b"
+  Education:
+    - "\\bcourse\\b"
+    - "\\budemy\\b"
+    - "\\bcoursera\\b"
+  Debt:
+    - "\\bemi\\b"
+    - "\\bloan\\b"
+    - "\\bcard payment\\b"
+  Transfer:
+    - "\\btransfer\\b"
+    - "\\bupi\\b"
+    - "\\bimps\\b"
+    - "\\bneft\\b"
+    - "\\bwire\\b"
